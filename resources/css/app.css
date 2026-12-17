@@ -1,0 +1,164 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.jsx';
+
+@theme {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-nusa-ivory: #FAF8F5;
+    --color-nusa-cream: #F3EFEA;
+    --color-nusa-obsidian: #141414;
+    --color-nusa-charcoal: #2B2B2B;
+    --color-nusa-muted: #76716B;
+    --color-nusa-gold: #B89352;
+    --color-nusa-gold-dark: #9A773B;
+    --color-nusa-border: #E6E0D6;
+}
+
+@layer components {
+    .seller-input {
+        width: 100%;
+        border: 1px solid #E6E0D6;
+        border-radius: 0.75rem;
+        background-color: #fff;
+        padding: 0.65rem 0.8rem;
+        color: #211F1B;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .seller-input:focus {
+        border-color: #B89352;
+        outline: none;
+        box-shadow: 0 0 0 3px rgb(184 147 82 / 15%);
+    }
+
+    .seller-input::placeholder {
+        color: #9A948A;
+    }
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: #FAF8F5;
+        color: #141414;
+    }
+
+    h1, h2, h3, .font-editorial {
+        font-family: var(--font-serif);
+    }
+}
+
+.admin-light {
+    background: #f4efe7 !important;
+    color: #27231f !important;
+}
+
+.admin-light > [class*="fixed"] {
+    display: none !important;
+}
+
+.admin-light :is([class*="bg-[#0D0C0B]"], [class*="bg-[#161412]"], [class*="bg-[#191714]"], [class*="bg-[#1E1B16]"]) {
+    background-color: #fffdfa !important;
+    background-image: none !important;
+}
+
+.admin-light [class*="bg-black/"] {
+    background-color: #f7f2eb !important;
+}
+
+.admin-light [class*="bg-white/"] {
+    background-color: #fffdfa !important;
+}
+
+.admin-light :is([class*="from-[#191714]"], [class*="from-[#1E1B16]"], [class*="from-white/"]) {
+    background-color: #fffdfa !important;
+    background-image: none !important;
+}
+
+.admin-light :is([class*="from-[#F3DCAD]"], [class*="from-[#E5C890]"]) {
+    background-color: #eadcc2 !important;
+    background-image: none !important;
+}
+
+.admin-light [class*="text-white"] {
+    color: #27231f !important;
+}
+
+.admin-light [class*="text-[#E5C890]"],
+.admin-light [class*="text-[#B89352]"],
+.admin-light [class*="text-[#D8C7A8]"] {
+    color: #8c682f !important;
+}
+
+.admin-light [class*="border-white/"] {
+    border-color: #e6e0d6 !important;
+}
+
+.admin-light :is([class*="text-amber-300"], [class*="text-sky-300"], [class*="text-indigo-300"], [class*="text-cyan-300"], [class*="text-rose-300"], [class*="text-emerald-300"]) {
+    color: #6f5a39 !important;
+}
+
+.admin-light [class*="placeholder-white/"]::placeholder {
+    color: #8a847b !important;
+}
+
+.admin-light [class*="shadow-[0_"] {
+    box-shadow: 0 8px 24px rgba(61, 48, 30, 0.08) !important;
+}
+
+.admin-light [class*="rounded-[28px]"],
+.admin-light [class*="rounded-[32px]"],
+.admin-light [class*="rounded-[34px]"] {
+    border-radius: 22px !important;
+}
+
+.admin-light .admin-topbar,
+.admin-light .admin-navigation {
+    background: #fffdfa !important;
+    border: 1px solid #e6e0d6 !important;
+    box-shadow: 0 8px 24px rgba(61, 48, 30, 0.08) !important;
+    backdrop-filter: none !important;
+}
+
+.admin-light .admin-nav-active {
+    background: #282520 !important;
+    color: #fffdfa !important;
+    box-shadow: none !important;
+}
+
+.admin-light .admin-nav-active [class*="text-white"] {
+    color: #fffdfa !important;
+}
+
+.admin-light .admin-hero-card,
+.admin-light .admin-insight-panel,
+.admin-light .admin-stat-card {
+    background: #fffdfa !important;
+    border-color: #e6e0d6 !important;
+    box-shadow: 0 8px 24px rgba(61, 48, 30, 0.07) !important;
+}
+
+.admin-light .admin-commission-card {
+    background: #efe5d2 !important;
+    border-color: #dfcfb1 !important;
+    box-shadow: 0 8px 24px rgba(90, 68, 34, 0.08) !important;
+}
+
+.admin-light .admin-kpi-icon {
+    background: #f4efe7 !important;
+    color: #8c682f !important;
+}
+
+.admin-light button[class*="bg-[#141414]"],
+.admin-light a[class*="bg-[#141414]"] {
+    background-color: #282520 !important;
+    color: #fffdfa !important;
+}
